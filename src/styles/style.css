@@ -1,0 +1,328 @@
+@import url("./global.css");
+
+header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: var(--color-primary-idrante);
+    padding: 24px 0;
+    border-bottom: 10px solid var(--color-primary-laranja);
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+li a {
+    color: var(--color-neutral-boracha);
+    text-decoration: none;
+    font-family: var(--font-body);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 115px;
+    background-color: var(--color-neutral-boracha);
+    padding: 80px 0;
+}
+
+h1 {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-h1);
+    font-family: var(--font-title);
+    font-weight: 400;
+    line-height: 64px;
+}
+
+.texto-laranja {
+    color: var(--color-primary-laranja);
+}
+
+.titulo-main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.titulo-main p {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-body);
+    width: 638px;
+    font-family: var(--font-body);
+}
+
+.Principais-section {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+    background-color: var(--color-neutral-boracha);
+    padding: 90px 0;
+}
+
+.Principais-section h2 {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.Principais-section p {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 761px;
+}
+
+.apresentacao-box {
+    display: flex;
+    gap: 48px;
+}
+
+.apresentacao-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+}
+
+.apresentacao-card h3 {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-h6);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-falando-sobre {
+    display: flex;
+    gap: 73px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--color-primary-idrante);
+    padding: 60px 0;
+    border-bottom: 10px solid var(--color-primary-laranja);
+}
+
+.texto-amarelo {
+    color: var(--color-primary-mostarda);
+}
+
+.section-falando-sobre-texto h2 {
+    color: var(--color-neutral-boracha);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-falando-sobre-texto p {
+    color: var(--color-neutral-boracha);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 638px;
+}
+
+.section-falando-sobre-texto2 h3 {
+    color: var(--color-neutral-boracha);
+    font-size: var(--font-size-h3);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-falando-sobre-texto2 p {
+    color: var(--color-neutral-boracha);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 638px;
+}
+
+.section-risoto-outros {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0;
+    background-color: var(--color-neutral-boracha);
+}
+
+.section-risoto-outros-alem {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section-risoto-outros-alem h2 {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.section-risoto-outros-alem p {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 638px;
+}
+
+.section-cards-pratos-outros {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 0;
+    background-color: var(--color-primary-idrante);
+    border-top: 10px solid var(--color-primary-laranja);
+    border-bottom: 10px solid var(--color-primary-laranja);
+}
+
+.section-cards-pratos-outros h2 {
+    color: var(--color-neutral-boracha);
+    font-size: var(--font-size-h2);
+    font-weight: 400;
+    font-family: var(--font-title);
+}
+
+.pratos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.pratos-cards {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 56px;
+    width: 1140px;
+    color: var(--color-neutral-boracha);
+    padding: 20px 0;
+}
+
+.pratos-cards1 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 56px;
+    width: 1140px;
+    color: var(--color-neutral-boracha);
+    padding: 20px 0;
+}
+
+.pratos-cards-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 500px;
+}
+
+.pratos-cards-texto h3 {
+    color: var(--color-neutral-boracha);
+    font-size: var(--font-size-h3);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+.pratos-cards-texto p {
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+}
+
+.section-mini {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 0;
+    background-color: var(--color-neutral-boracha);
+}
+
+.mini-explicacao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.mini-explicacao h2 {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-h2);
+    font-weight: 400;
+    font-family: var(--font-title);
+}
+
+.mini-explicacao p {
+    color: var(--color-neutral-black);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    width: 820px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 180px;
+    background-color: var(--color-primary-idrante);
+    padding: 60px 0;
+    border-top: 10px solid var(--color-primary-laranja);
+    color: var(--color-neutral-boracha);
+}
+
+.logo-nome {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo-nome h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 400;
+    line-height: 42px;
+}
+
+.redes-sociais {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.redes-sociais h3,
+.contatos h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h5);
+    font-weight: 400;
+}
+
+.redes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.redes h4 {
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    font-weight: 400;
+}
+
+.contatos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.contatos-icones {
+    display: flex;
+    gap: 16px;
+}
