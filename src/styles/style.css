@@ -327,3 +327,7 @@ footer {
     display: flex;
     gap: 16px;
 }
+
+html {
+    scroll-behavior: smooth;
+}
