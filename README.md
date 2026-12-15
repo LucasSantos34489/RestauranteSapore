@@ -1,12 +1,14 @@
 # 🍽️ Restaurante Sapore
 
-Landing page do Restaurante Sapore, desenvolvida utilizando **HTML e CSS**.
+Landing page do **Restaurante Sapore**, desenvolvida utilizando **HTML** e **CSS**.
 
 O site apresenta a identidade visual do restaurante, seus pratos, receitas e história, com uma navegação organizada e uma apresentação visual inspirada na gastronomia.
 
+---
+
 ## 🌐 Acesse o site
 
-**[Restaurante Sapore](https://roaring-moonbeam-db0cc3.netlify.app)**
+🔗 [Restaurante Sapore](https://roaring-moonbeam-db0cc3.netlify.app)
 
 ---
 
@@ -16,22 +18,20 @@ A identidade visual foi planejada no Figma, definindo a paleta de cores, tipogra
 
 ### Style Guide
 
-<img width="259" height="617" alt="image" src="https://github.com/user-attachments/assets/2872c1d4-a695-41d6-bbdd-6d3093889cbd" />
+![Style Guide](docs/style-guide.webp)
 
-
-**Paleta de cores:**
+### Paleta de cores
 
 | Cor | Código |
-|---|---|
-| Laranja | `#E85D04` |
-| Mostarda | `#FFBA08` |
-| Vermelho | `#D00000` |
-| Branco | `#FFFFFF` |
-| Preto | `#000000` |
-| Fumaça | `#2B2D42` |
+| :--- | :--- |
+| **Laranja** | `#E85D04` |
+| **Mostarda** | `#FFBA08` |
+| **Vermelho** | `#D00000` |
+| **Branco** | `#FFFFFF` |
+| **Preto** | `#000000` |
+| **Fumaça** | `#2B2D42` |
 
-**Tipografia:**
-
+### Tipografia
 - **Bebas Neue:** utilizada nos títulos.
 - **Inter:** utilizada nos textos e descrições.
 
@@ -39,9 +39,7 @@ A identidade visual foi planejada no Figma, definindo a paleta de cores, tipogra
 
 O Wireframe foi utilizado para organizar a estrutura da página. O Protótipo de Alta Fidelidade apresenta a aparência visual planejada, incluindo cores, imagens, textos e disposição dos elementos.
 
-<img width="362" height="876" alt="image" src="https://github.com/user-attachments/assets/f1f08efb-fc92-48ae-a1c8-1b95d67b7b13" />
-
-
+![Wireframe e Protótipo](docs/wireframe-e-prototipo.webp)
 
 ---
 
@@ -50,87 +48,69 @@ O Wireframe foi utilizado para organizar a estrutura da página. O Protótipo de
 O site está dividido nas seguintes seções:
 
 ### Cabeçalho
-
 Contém a logo do Restaurante Sapore e o menu de navegação com acesso às seções principais:
-
-- Principais.
-- Receita.
-- Pratos.
-- História.
+- **Principais**
+- **Receita**
+- **Pratos**
+- **História**
 
 ### Apresentação principal
-
-Apresenta a frase **"Mais que sabor, uma experiência para recordar."**, acompanhada de um texto introdutório e uma imagem relacionada à gastronomia.
+Apresenta a frase *"Mais que sabor, uma experiência para recordar."*, acompanhada de um texto introdutório e uma imagem relacionada à gastronomia.
 
 ### Nossos pratos principais
-
 Apresenta os principais destaques do cardápio:
-
-- Lasanha.
-- Pizza de Pepperoni.
-- Strogonoff.
-- Pudim.
+- **Lasanha**
+- **Pizza Pepperoni**
+- **Strogonoff**
+- **Pudim**
 
 ### Apresentação do restaurante
-
 Destaca a identidade do Restaurante Sapore e sua proposta gastronômica, incluindo uma seção dedicada às massas.
 
 ### Receitas
-
-Apresenta outras opções gastronômicas, com destaque para o risoto de camarão.
+Apresenta outras opções gastronômicas, com destaque para o risoto de camarões.
 
 ### Outros pratos famosos
-
-Apresenta outras opções do cardápio:
-
-- Filé à Parmegiana.
-- Moqueca de Peixe.
-- Escondidinho de Carne-Seca.
-- Bobó de Camarão.
-
-Cada prato possui uma imagem e uma descrição.
+Apresenta outras opções do cardápio com imagem, descrição e preço:
+- **Filé à Parmegiana:** R\$ 54,90
+- **Moqueca de Peixe:** R\$ 57,30
+- **Escondidinho de Carne-Seca:** R\$ 67,67
+- **Bobó de Camarão:** R\$ 80,90
 
 ### História
-
 Apresenta informações sobre a história e a proposta do Restaurante Sapore, acompanhadas por uma imagem do ambiente do estabelecimento.
 
 ### Rodapé
-
 Contém a identificação do restaurante e elementos relacionados às redes sociais e aos meios de contato:
-
-- Instagram.
-- TikTok.
-- Facebook.
-- Telefone.
-- WhatsApp.
-- Discord.
+- **Redes sociais:** Instagram (`@sapore_oficial`), TikTok (`@sapore`) e Facebook (`@restaurante_sapore`).
+- **Contatos:** Telefone, WhatsApp e Discord.
 
 ---
 
 ## ⚙️ Tecnologias utilizadas
 
-- **HTML5:** estruturação do conteúdo.
-- **CSS3:** estilização e organização dos elementos.
+- **HTML:** estruturação do conteúdo.
+- **CSS:** estilização e organização dos elementos.
 - **Figma:** planejamento visual e prototipação.
 - **Netlify:** hospedagem do site.
 - **GitHub:** armazenamento do código-fonte.
 
+---
+
 ## 🧩 Recursos utilizados
 
-### HTML5
-
+### HTML
 - `header`: cabeçalho.
 - `nav`: menu de navegação.
 - `main`: conteúdo principal.
 - `section`: organização das seções.
-- `h1`, `h2` e `h3`: hierarquia dos títulos.
-- `p`: textos e descrições.
+- `h1`, `h2`, `h3` e `h4`: hierarquia dos títulos.
+- `p` e `span`: textos, descrições e preços.
 - `img`: inserção de imagens.
 - `a`: links de navegação.
 - `footer`: rodapé.
 
-### CSS3
-
+### CSS
 - Reset CSS.
 - Variáveis CSS.
 - Flexbox.
@@ -181,6 +161,8 @@ Restaurante-Sapore/
             └── Discord.svg
 ```
 
+---
+
 ## 🚀 Como executar o projeto
 
 1. Baixe ou clone o repositório.
@@ -189,9 +171,7 @@ Restaurante-Sapore/
 4. Abra o arquivo em um navegador.
 5. Utilize o menu para navegar pelas seções da página.
 
-### Acesso online
-
-**[https://roaring-moonbeam-db0cc3.netlify.app](https://roaring-moonbeam-db0cc3.netlify.app)**
+**Acesso online:** https://roaring-moonbeam-db0cc3.netlify.app
 
 ---
 
