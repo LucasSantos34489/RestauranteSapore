@@ -16,7 +16,8 @@ A identidade visual foi planejada no Figma, definindo a paleta de cores, tipogra
 
 ### Style Guide
 
-![Style Guide do Restaurante Sapore](docs/style-guide.webp)
+<img width="259" height="617" alt="image" src="https://github.com/user-attachments/assets/2872c1d4-a695-41d6-bbdd-6d3093889cbd" />
+
 
 **Paleta de cores:**
 
