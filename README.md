@@ -1,6 +1,6 @@
 # 🍽️ Restaurante Sapore
 
-Landing page do Restaurante Sapore, desenvolvida utilizando **HTML5 e CSS3**.
+Landing page do Restaurante Sapore, desenvolvida utilizando **HTML e CSS**.
 
 O site apresenta a identidade visual do restaurante, seus pratos, receitas e história, com uma navegação organizada e uma apresentação visual inspirada na gastronomia.
 
