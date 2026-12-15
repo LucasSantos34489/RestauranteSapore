@@ -236,6 +236,13 @@ h1 {
     font-family: var(--font-body);
 }
 
+.preco-prato {
+    color: var(--color-primary-mostarda);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    letter-spacing: 1px;
+}
+
 .section-mini {
     display: flex;
     flex-direction: column;
@@ -336,4 +343,120 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 1200px) {
+    main {
+        gap: 40px;
+        padding: 60px 24px;
+    }
+
+    .titulo-main p,
+    .Principais-section p,
+    .section-falando-sobre-texto p,
+    .section-falando-sobre-texto2 p,
+    .section-risoto-outros-alem p,
+    .mini-explicacao p {
+        width: 100%;
+        max-width: 650px;
+    }
+
+    .apresentacao-box {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 32px;
+        padding: 0 24px;
+    }
+
+    .section-falando-sobre {
+        gap: 40px;
+        padding: 60px 24px;
+    }
+
+    .pratos-cards,
+    .pratos-cards1 {
+        width: 100%;
+        max-width: 900px;
+        padding: 20px 24px;
+    }
+
+    .pratos-cards-texto {
+        width: 100%;
+    }
+
+    footer {
+        gap: 80px;
+        padding: 60px 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    main {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+        line-height: 46px;
+    }
+
+    .Principais-section,
+    .section-risoto-outros,
+    .section-cards-pratos-outros,
+    .section-mini {
+        padding: 50px 20px;
+    }
+
+    .section-falando-sobre {
+        flex-direction: column;
+        gap: 32px;
+        padding: 50px 20px;
+    }
+
+    .pratos-cards,
+    .pratos-cards1 {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 16px 0;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 36px;
+        padding: 40px 20px;
+    }
+
+    .logo-nome {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .redes,
+    .contatos-icones {
+        justify-content: center;
+    }
 }
