@@ -39,7 +39,8 @@ A identidade visual foi planejada no Figma, definindo a paleta de cores, tipogra
 
 O Wireframe foi utilizado para organizar a estrutura da página. O Protótipo de Alta Fidelidade apresenta a aparência visual planejada, incluindo cores, imagens, textos e disposição dos elementos.
 
-<img width="344" height="842" alt="image" src="https://github.com/user-attachments/assets/4938b0fa-fd4b-40d4-b5a6-dda406168f0b" />
+<img width="362" height="876" alt="image" src="https://github.com/user-attachments/assets/f1f08efb-fc92-48ae-a1c8-1b95d67b7b13" />
+
 
 
 ---
