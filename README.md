@@ -39,7 +39,8 @@ A identidade visual foi planejada no Figma, definindo a paleta de cores, tipogra
 
 O Wireframe foi utilizado para organizar a estrutura da página. O Protótipo de Alta Fidelidade apresenta a aparência visual planejada, incluindo cores, imagens, textos e disposição dos elementos.
 
-![Wireframe e protótipo do Restaurante Sapore](docs/wireframe-e-prototipo.webp)
+<img width="344" height="842" alt="image" src="https://github.com/user-attachments/assets/4938b0fa-fd4b-40d4-b5a6-dda406168f0b" />
+
 
 ---
 
